@@ -1,6 +1,4 @@
---184-Leetcode
---department highest salary
-
+--department highest salary--
 
 SELECT d.name AS Department,
        e.name AS Employee,
